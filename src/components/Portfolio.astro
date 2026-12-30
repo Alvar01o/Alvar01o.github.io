@@ -166,10 +166,10 @@ const links = [
         </div>
         <div class="projects-grid">
           {t.projects.items.map((p) => (
-            <a class="project reveal" href={`${site.github}/${p.name}`} target="_blank" rel="noopener noreferrer">
+            <a class="project reveal" href={'url' in p ? p.url : `${site.github}/${p.name}`} target="_blank" rel="noopener noreferrer">
               <div class="p-top">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5a1 1 0 0 0 0 2H20v2H6.5A2.5 2.5 0 0 1 4 19.5v-15zM6.5 4a.5.5 0 0 0-.5.5v11.2c.15-.07.32-.1.5-.1H18V4H6.5z" fill="currentColor"/></svg>
-                <span class="p-view">{t.projects.view} ↗</span>
+                <span class="p-view">{'url' in p ? t.projects.viewSite : t.projects.view} ↗</span>
               </div>
               <h3>{p.name}</h3>
               <p>{p.desc}</p>

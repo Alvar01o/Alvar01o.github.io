@@ -130,7 +130,9 @@ const es = {
     text: 'Repositorios públicos donde practico, pruebo ideas y comparto lo que aprendo.',
     view: 'Ver en GitHub',
     more: 'Ver todos los repositorios',
+    viewSite: 'Ver la web',
     items: [
+      { name: 'guakaro', url: 'https://alvar01o.github.io/guakaro/', desc: 'Terminal desplegable para Mac: aparece sobre cualquier aplicación con una tecla. Port de Guake a macOS, libre y con instalación por Homebrew.', tags: ['macOS', 'Python', 'GTK', 'Homebrew'] },
       { name: 'kubernetes-playground', desc: 'Entorno local de Kubernetes con Minikube para practicar despliegue y administración de contenedores: exposición con LoadBalancer, escalado con ReplicaSets, rolling updates y rollbacks.', tags: ['Kubernetes', 'Minikube', 'Docker', 'kubectl'] },
       { name: 'pagopar-market-api', desc: 'Desarrollo propio para gestionar pagos a través del servicio Pagopar, con Node.js y TypeScript.', tags: ['TypeScript', 'Node.js', 'Pagos'] },
       { name: 'IssueTracker', desc: 'API de gestión de tareas con Spring Boot, caché y transacciones.', tags: ['Java', 'Spring Boot', 'Caché', 'Transacciones'] },
@@ -300,7 +302,9 @@ const en: typeof es = {
     text: 'Public repositories where I practice, try ideas and share what I learn.',
     view: 'View on GitHub',
     more: 'See all repositories',
+    viewSite: 'Visit the website',
     items: [
+      { name: 'guakaro', url: 'https://alvar01o.github.io/guakaro/', desc: 'A drop-down terminal for Mac that slides in over any app with one key. An open source port of Guake to macOS, installed with Homebrew.', tags: ['macOS', 'Python', 'GTK', 'Homebrew'] },
       { name: 'kubernetes-playground', desc: 'A local Kubernetes environment with Minikube to practice deploying and managing containers: LoadBalancer exposure, ReplicaSet scaling, rolling updates and rollbacks.', tags: ['Kubernetes', 'Minikube', 'Docker', 'kubectl'] },
       { name: 'pagopar-market-api', desc: 'Own development to handle payments through the Pagopar service, built with Node.js and TypeScript.', tags: ['TypeScript', 'Node.js', 'Payments'] },
       { name: 'IssueTracker', desc: 'Task manager API with Spring Boot, caching and transactions.', tags: ['Java', 'Spring Boot', 'Caching', 'Transactions'] },
